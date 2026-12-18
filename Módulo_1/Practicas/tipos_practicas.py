@@ -1,61 +1,41 @@
-# -------------- PRACTICAS --------------
 # PRACTICA 01 - TIPOS DE DATOS
 
 # Ejercicio 1:
 # Convertir "2048" a entero.
-
-
-# Ejercicio 2:
-# Convertir "98.75" a flotante.
-
-
-# Ejercicio 3:
-# Almacenar un numero telefonico ficticio como texto.
-
-
-# Ejercicio 4:
-# Identificar el tipo de dato de 9 / 3.
-
-
-# Ejercicio 5:
-# Identificar el tipo de dato de 9 // 3.
-
-
-# Ejercicio 6:
-# Predecir el resultado de int(8.99).
-
-
-# Ejercicio 7:
-# Predecir el resultado de bool(0).
-
-
-# EJC1
 print(type("2048"))
 print(type(int("2048")))
 
-# EJC2
+# Ejercicio 2:
+# Convertir "98.75" a flotante.
 print(type("98.75"))
 print(type(float("98.75")))
 
-# EJC3
+# Ejercicio 3:
+# Almacenar un numero telefonico ficticio como texto.
 numero_telefonico = "946523875"
 print(type(numero_telefonico))
 
-# EJC4
+# Ejercicio 4:
+# Identificar el tipo de dato de 9 / 3.
 print(type(9/3))
 print(9/3)
 
-# EJC5
+# Ejercicio 5:
+# Identificar el tipo de dato de 9 // 3.
 print(type(9//3))
 print(9//3)
 
-# EJC6
+# Ejercicio 6:
+# Predecir el resultado de int(8.99).
 print(int(8.99)) #8
 
-# EJC7
+# Ejercicio 7:
+# Predecir el resultado de bool(0).
 print(bool(0)) #false
 
+
 # --------------------------------------------------------------
+
 
 # PRACTICA 02 - TIPOS DE DATOS
 
